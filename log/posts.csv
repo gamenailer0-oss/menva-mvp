@@ -175,3 +175,4 @@ time,n,id,status,detail
 "2026-11-29T15:57:18.355Z","41","owners-staff-time","story-posted","18206427163388448"
 "2026-12-04T15:34:21.773Z","44","the-indecisive","posted","https://www.instagram.com/p/DgiCXPCEUmk/"
 "2026-12-04T15:34:27.858Z","44","the-indecisive","story-failed","Instagram POST /17841480439266793/media_publish failed (400): Media ID is not available The media is not ready for publishing, please wait for a moment"
+"2026-12-04T22:32:58.424Z","","trend-watch","skipped","lil wayne: needs ANTHROPIC_API_KEY to write about ""lil wayne"""
