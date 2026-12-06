@@ -179,3 +179,4 @@ time,n,id,status,detail
 "2026-12-05T16:01:38.620Z","45","every-angle-sandwich","posted","https://www.instagram.com/p/DgkqSFRGv40/"
 "2026-12-05T16:01:50.381Z","45","every-angle-sandwich","story-posted","18085577270413063"
 "2026-12-06T16:04:01.395Z","46","owners-myths","posted","https://www.instagram.com/p/DgnPWLuoPMH/"
+"2026-12-06T16:04:06.188Z","46","owners-myths","story-failed","Instagram POST /17841480439266793/media_publish failed (400): Media ID is not available The media is not ready for publishing, please wait for a moment"
