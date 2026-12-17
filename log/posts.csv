@@ -186,3 +186,4 @@ time,n,id,status,detail
 "2026-12-16T17:42:43.168Z","9","saga-09-mama-joins","posted","https://www.instagram.com/p/DhBKl8emInY/"
 "2026-12-16T17:42:48.968Z","9","saga-09-mama-joins","story-failed","Instagram POST /17841480439266793/media_publish failed (400): The requested resource does not exist The media with 17,904,298,536,681,309 cannot be found."
 "2026-12-17T18:46:52.544Z","53","closeup-trio","posted","https://www.instagram.com/p/DhD2u3KGqBe/"
+"2026-12-17T18:47:04.509Z","53","closeup-trio","story-posted","18019832759996021"
